@@ -1,0 +1,39 @@
+.contact {
+  padding: 80px 0;
+  background: linear-gradient(180deg, #fff1f5 0%, #fce8ef 100%);
+  border-top: 1px solid rgba(232, 210, 218, 0.8);
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 34px;
+  color: #5f4450;
+  margin-bottom: 12px;
+}
+
+.contact p {
+  color: #6c5a62;
+}
+
+.phone {
+  margin-top: 18px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 34px;
+  font-weight: 700;
+  color: #b05b7a;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 700px) {
+  .contact {
+    padding: 60px 0;
+  }
+
+  .contact h2 {
+    font-size: 28px;
+  }
+
+  .phone {
+    font-size: 28px;
+  }
+}
